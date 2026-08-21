@@ -10,11 +10,7 @@
 <img src="https://img.shields.io/github/followers/tdhssy?label=Followers&style=for-the-badge&color=8A2BE2&labelColor=555555" alt="Followers" />
 <img src="https://img.shields.io/github/stars/tdhssy?label=Stars&style=for-the-badge&color=8A2BE2&labelColor=555555" alt="Stars" />
 
-<br/>
-
----
-
-<br/>
+<br/><br/>
 
 <a href="https://github.com/tdhssy">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
