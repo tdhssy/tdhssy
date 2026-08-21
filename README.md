@@ -12,10 +12,10 @@
 <img src="https://komarev.com/ghpvc/?username=tdhssy&label=👁️+Vues&color=8A2BE2&style=for-the-badge" alt="Compteur de vues du profil" />
 </td>
 <td align="center">
-<img src="https://img.shields.io/github/followers/tdhssy?label=🤝+Followers&style=for-the-badge&color=8A2BE2&labelColor=555555" alt="Followers" />
+<img src="https://img.shields.io/github/followers/tdhssy?label=Followers&style=for-the-badge&color=8A2BE2&labelColor=555555" alt="Followers" />
 </td>
 <td align="center">
-<img src="https://img.shields.io/github/stars/tdhssy?label=⭐+Stars&style=for-the-badge&color=8A2BE2&labelColor=555555" alt="Stars" />
+<img src="https://img.shields.io/github/stars/tdhssy?label=Stars&style=for-the-badge&color=8A2BE2&labelColor=555555" alt="Stars" />
 </td>
 </tr>
 </table>
