@@ -10,10 +10,14 @@
 <img src="https://img.shields.io/github/followers/tdhssy?label=Followers&style=for-the-badge&color=8A2BE2&labelColor=555555" alt="Followers" />
 <img src="https://img.shields.io/github/stars/tdhssy?label=Stars&style=for-the-badge&color=8A2BE2&labelColor=555555" alt="Stars" />
 
-<br/><br/>
+<br/>
 
-<a href="https://github.com/tdhssy">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+---
+
+<br/>
+
+<a href="https://tdhssy.github.io">
+<img src="https://img.shields.io/badge/Site-181717?style=for-the-badge&logo=github&logoColor=white" alt="Site personnel" />
 </a>
 <a href="https://linkedin.com/in/theo-dhaussy">
 <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn" />
